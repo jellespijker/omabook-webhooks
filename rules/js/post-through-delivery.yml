@@ -1,0 +1,11 @@
+id: post-through-delivery
+language: javascript
+severity: error
+message: Only Delivery (lib/delivery.js) sends anything, and only what Report made, so the privacy gate can't be gone around.
+ignores:
+  - lib/delivery.js
+  - tests/**
+rule:
+  any:
+    - pattern: omabook.http.$METHOD($$$ARGS)
+    - pattern: omabook.http

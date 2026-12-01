@@ -1,0 +1,7 @@
+id: log-no-values
+valid:
+  - 'console.warn("Webhooks: " + kind + " was not delivered.");'
+invalid:
+  - 'console.warn("Webhooks: " + address);'
+  - "console.log(error.message);"
+  - 'omabook.log("to " + url);'

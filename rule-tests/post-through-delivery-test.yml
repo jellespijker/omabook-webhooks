@@ -1,0 +1,6 @@
+id: post-through-delivery
+valid:
+  - "Delivery.send(Report.opened(event));"
+invalid:
+  - 'omabook.http.post("https://example.org", {});'
+  - "var web = omabook.http;"

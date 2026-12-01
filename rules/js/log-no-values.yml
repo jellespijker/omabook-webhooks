@@ -1,0 +1,12 @@
+id: log-no-values
+language: javascript
+severity: error
+message: A log line is plain words. The webhook's address is a secret, and an error from omabook.http can carry it.
+rule:
+  any:
+    - pattern: console.$METHOD($$$ARGS)
+    - pattern: omabook.log($$$ARGS)
+  has:
+    stopBy: end
+    kind: identifier
+    regex: ^(url|address|error|reason|why)$

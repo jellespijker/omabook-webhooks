@@ -1,0 +1,9 @@
+# What the plugin keeps while it runs: settings, the webhook's address among them.
+/data/
+# Scratch of the tests and of trying things out.
+.scratch/
+__pycache__/
+*.pyc
+*.error
+# Each person's own agent settings stay local.
+/.claude/

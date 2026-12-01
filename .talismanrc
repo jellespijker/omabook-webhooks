@@ -1,0 +1,5 @@
+# Talisman (secret scanning on commit). Findings of low severity (the word
+# "secret" in prose) are shown but don't block; anything that looks like a key
+# or a token does.
+threshold: medium
+version: "1.0"

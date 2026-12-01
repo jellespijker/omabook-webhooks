@@ -1,0 +1,9 @@
+{
+    "name": "Webhooks",
+    "version": "1.0",
+    "author": "",
+    "description": "Tells a webhook, such as a Home Assistant automation, when you open or close a book. Needs Omabook 0.8.1.",
+    "omabook": "0.8.1",
+    "script": "main.js",
+    "permissions": ["http"]
+}
