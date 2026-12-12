@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-## 1.0 - 2026-12-01
+## 1.0 - 2026-12-13
 
 - The first version: tells a webhook, such as a Home Assistant automation, when a book is opened or
   closed, with the event, the time and a name for the computer typed in the settings (#1). It needs
